@@ -1,0 +1,39 @@
+## How to convert videos to a compatible format
+
+Videos with the following specifications are confirmed to work:
+```
+codec_name : h264
+pix_fmt    : yuv420
+```
+If your video doesn't meet those specifications then it's not guaranteed that the video will be supported.
+
+You can convert the video to guarantee that the video will be supported. The ffmpeg.exe executable is needed for this. It can be downloaded from: https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z
+
+Run the following in a powershell window, replacing the specific paths with your own:
+
+```powershell
+# Replace with your information
+$ffmpegPath = "C:\Path\To\ffmpeg.exe"
+$videoSourcePath = "C:\Path\To\sourceVideo.ext"
+$videoDestinationPath = "C:\Path\To\DestinationVideo.mp4"
+
+# Process Video
+$arguments = @("-y", "-i", "`"$videoSourcePath`"", "-c:v", "libx264", "-c:a", "mp3", "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-pix_fmt", "yuv420p", "-f", "mp4", "`"$videoDestinationPath`"")
+Start-Process -FilePath $ffmpegPath -ArgumentList $arguments
+```
+
+## How to know the specifications of your video file
+
+The ffprobe.exe executable is needed for this. It can be downloaded from: https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z
+
+Run the following in a powershell window, replacing the specific paths with your own:
+
+```powershell
+# Replace with your information
+$ffprobePath = "C:\Path\To\ffprobe.exe"
+$videoSourcePath = "C:\Path\To\sourceVideo.ext"
+
+# Process Video
+$arguments = @("-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height, codec_name, pix_fmt, duration", "-of", "json", "`"$videoSourcePath`"")
+(& $ffProbePath $arguments | ConvertFrom-Json).streams
+```
