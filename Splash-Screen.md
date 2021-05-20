@@ -5,7 +5,7 @@ To verify this, run the following in a powershell window:
 (($env:path).split(';')) -contains "C:\Windows\System32\WindowsPowerShell\v1.0\"
 ```
 
-If the result is `False`, use the following command to add powershell to the `PATH` enviroment variable and fix the issue. Powershell needs to be running with administrator:
+If the result is `False`, use the following command to add powershell to the `PATH` enviroment variable and fix the issue. Powershell needs to be running as administrator:
 ```powershell
 [System.Environment]::SetEnvironmentVariable("Path", "C:\Windows\System32\WindowsPowerShell\v1.0\;" + [Environment]::GetEnvironmentVariable('Path', [EnvironmentVariableTarget]::Machine), [System.EnvironmentVariableTarget]::Machine)
 ```
