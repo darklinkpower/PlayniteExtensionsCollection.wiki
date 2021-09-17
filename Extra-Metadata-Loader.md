@@ -25,6 +25,7 @@ It can also be used to return a `bool` value if used in another property.
 ![](https://i.imgur.com/WkKNETh.png)
 
 # Extension settings
+### User settings
 The source name of the plugin is `ExtraMetadataLoader`
 
 |             Setting            |         Type        | Default |                                      Description                                      |
@@ -63,6 +64,9 @@ Binding example:
 | IsTrailerAvailable      | bool | false   | Indicates if trailer video is available                 |
 | IsMicrotrailerAvailable | bool | false   | Indicates if Microtrailer video is available            |
 | IsAnyVideoAvailable     | bool | false   | Indicates if trailer or microtrailer video is available |
+
+
+Binding example:
 
 ```
 [...]
