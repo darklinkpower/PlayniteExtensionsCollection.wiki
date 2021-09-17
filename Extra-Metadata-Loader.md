@@ -1,4 +1,15 @@
+Full integration tutorial for theme developers is available in the Playnite documentation: https://playnite.link/docs/devel/tutorials/themes/extensionIntegration.html
+
 ## Integration of custom controls in custom themes
+
+### Visibility of elements according to extension installation status
+Example:
+```
+[...]
+<Grid Visibility="{PluginStatus Plugin=ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429, Status=Installed}">
+[...]
+```
+It can also be used to return a `bool` value if used in another property.
 
 ### Video control
 ```
@@ -11,6 +22,7 @@
 ```
 <ContentControl x:Name="ExtraMetadataLoader_LogoLoaderControl" />
 ```
+![](https://i.imgur.com/WkKNETh.png)
 
 # Extension settings
 The source name of the plugin is `ExtraMetadataLoader`
