@@ -38,7 +38,7 @@ The source name of the plugin is `ExtraMetadataLoader`
 | FallbackVideoSource            | bool                | true    | Indicates if other type of video should be played if selected video type is not found |
 | DefaultVolume                  | double              | 100     | Indicates the default volume in percentage                                            |
 | VideoControlsOpacity           | double              | 0.3     | Indicates the opacity of video controls                                               |
-| VideoControlsOpacityMouseOver  | bool                | 1.0     | Indicates the opacity of video controls when the mouse is hovering the player         |
+| VideoControlsOpacityMouseOver  | double              | 1.0     | Indicates the opacity of video controls when the mouse is hovering the player         |
 | VideoControlsVerticalAlignment | VerticalAlignment   | Bottom  | Indicates the vertical alignment of the video controls inside the video player        |
 | EnableLogos                    | bool                | true    | Indicates if logos are enabled in settings                                            |
 | LogoMaxWidth                   | double              | 600     | Indicates the maximum width of the logo configured in settings                        |
