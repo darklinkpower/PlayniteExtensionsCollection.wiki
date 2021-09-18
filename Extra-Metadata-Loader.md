@@ -73,7 +73,7 @@ Note: Tag needs to be used for detection, otherwise Playnite will crash if the e
 | IsMicrotrailerAvailable  | bool | false   | Indicates if Microtrailer video is available            |
 | IsAnyVideoAvailable      | bool | false   | Indicates if trailer or microtrailer video is available |
 | IsVideoPlaying           | bool | false   | Indicates if a video is currently being player          |
-| NewContextVideoAvailable | bool | false   | Indicates the new game context has a video available    |
+| NewContextVideoAvailable | bool | false   | Indicates if new game context has a video available     |
 
 
 Binding example:
