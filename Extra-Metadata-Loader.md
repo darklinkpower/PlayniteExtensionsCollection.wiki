@@ -50,7 +50,7 @@ Binding example:
 ```
 [...]
 <DataTrigger Binding="{PluginSettings Plugin=ExtraMetadataLoader, Path=EnableVideoPlayer}" Value="True">
-    <Setter Property="Background" Value="Green" />`
+    <Setter Property="Background" Value="Green" />
 </DataTrigger>
 [...]
 ```
@@ -71,7 +71,7 @@ Binding example:
 ```
 [...]
 <DataTrigger Binding="{PluginSettings Plugin=ExtraMetadataLoader, Path=IsLogoAvailable}" Value="True">
-    <Setter Property="Background" Value="Green" />`
+    <Setter Property="Background" Value="Green" />
 </DataTrigger>
 [...]
 ```
