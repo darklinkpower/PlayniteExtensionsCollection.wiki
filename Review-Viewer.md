@@ -16,3 +16,14 @@ It can also be used to return a `bool` value if used in another property.
 <ContentControl x:Name="ReviewViewer_ReviewsControl" />
 ```
 ![](https://i.imgur.com/cC83qSI.png)
+
+### Localization strings
+
+Localization strings can be used in themes when the extension is installed.
+
+To check available strings refer to: https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/ReviewViewer/Localization/en_US.xaml
+
+Example:
+```
+<Label Content="{DynamicResource LOCReview_Viewer_ReviewsLabel}"/>
+```
