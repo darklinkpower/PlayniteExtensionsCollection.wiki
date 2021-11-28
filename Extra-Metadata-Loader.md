@@ -49,12 +49,12 @@ The source name of the plugin is `ExtraMetadataLoader`
 Binding example:
 ```
 [...]
-<StackPanel Tag="{PluginSettings Plugin=ExtraMetadataLoader, Path=EnableVideoPlayer}">
+<StackPanel>
     <StackPanel.Style>
         <Style TargetType="StackPanel">
             <Setter Property="Visibility" Value="Collapsed" />
             <Style.Triggers>
-                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True">
+                <DataTrigger Binding="{PluginSettings Plugin=ExtraMetadataLoader, Path=EnableVideoPlayer, FallbackValue=False}" Value="True">
                     <Setter Property="Visibility" Value="Visible" />
                 </DataTrigger>
             </Style.Triggers>
@@ -62,7 +62,6 @@ Binding example:
     </StackPanel.Style>
 [...]
 ```
-Note: Tag needs to be used for detection, otherwise Playnite will crash if the extension is not installed and enabled.
 
 ### Extension data specific of the selected game
 
@@ -80,12 +79,12 @@ Binding example:
 
 ```
 [...]
-<StackPanel Tag="{PluginSettings Plugin=ExtraMetadataLoader, Path=IsAnyVideoAvailable}">
+<StackPanel>
     <StackPanel.Style>
         <Style TargetType="StackPanel">
             <Setter Property="Visibility" Value="Collapsed" />
             <Style.Triggers>
-                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True">
+                <DataTrigger Binding="{PluginSettings Plugin=ExtraMetadataLoader, Path=IsAnyVideoAvailable, FallbackValue=False}" Value="True">
                     <Setter Property="Visibility" Value="Visible" />
                 </DataTrigger>
             </Style.Triggers>
