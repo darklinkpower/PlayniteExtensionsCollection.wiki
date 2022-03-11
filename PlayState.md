@@ -1,0 +1,1 @@
+### Window notification style configuration
