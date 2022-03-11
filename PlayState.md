@@ -30,6 +30,6 @@ Certain games won't display these notifications by default. To solve this, you m
 
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/PlayState/wiki_07.jpg)
 
-7. After verifying that Playnite has been added to the priority list you can close the setting window. Congratulations, PlayState will now display Windows!
+7. After verifying that Playnite has been added to the priority list you can close the setting window. Congratulations, PlayState will now display Windows notifications for all your games!
 
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/PlayState/wiki_08.jpg)
