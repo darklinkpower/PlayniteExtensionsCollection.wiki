@@ -20,7 +20,10 @@ Sections:
 ## Troubleshooting
 
 ### File not found notification error
-A critical file is missing from your Special K install. This can be fixed by doing an install as explained in the [Install Special K](https://github.com/darklinkpower/PlayniteExtensionsCollection/wiki/Special-K-Helper#install-special-k) section.
+A critical file is missing from your Special K install. This can be fixed by doing an install as explained in the [Install Special K](#install-special-k) section.
+
+### Special K service could not be started notification error
+If you see this notification error, it means there was an issue starting the Special K services. To fix this, please refer to the step 4 in [Special K not starting](#special-k-not-starting).
 
 ### Game crashes or has issues when using Special K with the extension
 Special K is not compatible with all games and can introduce issues that can range from in-game issues to the game crashing or not booting at all. To fix this, you can exclude the game from using Special K by using the extension functionality
