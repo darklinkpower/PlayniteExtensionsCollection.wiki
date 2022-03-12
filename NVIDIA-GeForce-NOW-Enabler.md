@@ -20,7 +20,7 @@ This is always done for compatible when the extension setting to show Play Actio
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_05.jpg)
 
 ### NVIDIA GeForce NOW executable not found error notification
-That means NVIDIA GeForce NOW was not detected as install. To fix this, install NVIDIA GeForce Now from [here](https://www.nvidia.com/en-us/geforce-now/download/).
+That means NVIDIA GeForce NOW was not detected as installed. To fix this, install NVIDIA GeForce Now from [here](https://www.nvidia.com/en-us/geforce-now/download/).
 
 ### Game doesn't show the Play Action to launch via NVIDIA GeForce Now when it is launched
 1. First verify that the issue is not [NVIDIA GeForce NOW executable not found error notification](#nvidia-geforce-now-executable-not-found-error-notification)
