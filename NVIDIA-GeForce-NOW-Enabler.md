@@ -1,11 +1,15 @@
 ## Configuring and How to use
 1. Configure extension settings to how you like. You can configure to update the database automatically during Playnite startup, on library update or you can disable them if you only intend to do it manually from the extensions submenu.
+
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_01.jpg)
 
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_02.jpg)
 
 2. If you use the extensions submenu, you will be shown a dialog with the results.
+
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_03.jpg)
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_06.jpg)
 
 3. Games that have been succesfully detected as supported, will have a "NVIDIA GeForce NOW" feature added to them and will show the option to launch them via the service when launching them.
 
@@ -14,6 +18,8 @@
 ## Troubleshooting
 ### Extension is setting my games as installed
 This is always done for compatible when the extension setting to show Play Actions is enabled so allow the extension to show it as an option during game startup. A notification message will be shown when this happens or will be said in the results dialog.
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_05.jpg)
 
 ### NVIDIA GeForce NOW executable not found error notification
 That means NVIDIA GeForce NOW was not detected as install. To fix this, install NVIDIA GeForce Now from [here](https://www.nvidia.com/en-us/geforce-now/download/).
