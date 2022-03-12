@@ -1,6 +1,21 @@
+Sections:
+
+* [Requirements](#requirements)
+* [Troubleshooting](#troubleshooting)
+    * [File not found notification error](#file-not-found-notification-error)
+    * [Game crashes or has issues when using Special K with the extension](#game-crashes-or-has-issues-when-using-special-k-with-the-extension)
+    * [Special K not starting](#special-k-not-starting)
+* [Install Special K](#install-special-k)
+* [Install Reshade for Special K](#install-reshade-for-special-k)
+
+***
+
 ## Requirements
-1. If you don't have Special K installer, check the [Install Special K](#install-special-k) section.
-2.If you want to use [Reshade](https://reshade.me/) with Special K, check the [Install Reshade for Special K](#install-reshade-for-special-k) section.
+1. If you don't have Special K installer, check the [Install Special K](#install-special-k) section. (Obligatory)
+
+2. If you want to use [Reshade](https://reshade.me/) with Special K, check the [Install Reshade for Special K](#install-reshade-for-special-k) section. (Optional)
+
+***
 
 ## Troubleshooting
 
@@ -25,6 +40,8 @@ You can also temporarily disable starting Special K with games to test if it is 
 
 If there are still issues, please contact me via a new issue or on the [Playnite Discord](https://discord.gg/BrtABqe).
 
+***
+
 ## Install Special K
 Download Special K from Discord server: https://discord.gg/specialk
 
@@ -32,6 +49,7 @@ If you have never installed Special K, make sure to first install Special K usin
 
 ![](https://i.imgur.com/eo4dF63.png)
 
+***
 
 ## Install Reshade for Special K
 Instructions to install Reshade for Special K: https://wiki.special-k.info/en/SpecialK/ReShade
