@@ -32,11 +32,16 @@ You can also temporarily disable starting Special K with games to test if it is 
 
 ### Special K not starting
 1. Verify that there isn't a notification error when launching games. A notification can be added if there was an error when starting Special K.
-2. Verify that the extension is not set as disabled mode in the sidebar button if it is enabled
+
+2. Verify that the extension is not set as disabled mode in the sidebar button as this will make the extension to not launch Special K under any circumstance while in this mode.
+
 ![](https://i.imgur.com/kMGHTje.png)
+
 3. Verify if the services are detected as active on SKIF. If it is detected as running, then SK doesn't have the path to enable the game whitelisted in `Settings` -> `Whitelist Patterns` or has a compatibility issue with the game
 
 ![](https://i.imgur.com/H4O9Ify.png)
+
+4. In rare occasions, the Special K services will refuse to start for an unknown reason. In that case, you can try clicking the "Service" button a few times and see if the services get unstuck. As a last resort, restarting your PC can fix the issue.
 
 If there are still issues, please contact me via a new issue or on the [Playnite Discord](https://discord.gg/BrtABqe).
 
