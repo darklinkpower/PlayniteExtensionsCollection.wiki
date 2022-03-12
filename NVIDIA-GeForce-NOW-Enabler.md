@@ -17,7 +17,7 @@
 
 ## Troubleshooting
 ### Extension is setting my games as installed
-This is always done for compatible when the extension setting to show Play Actions is enabled so allow the extension to show it as an option during game startup. A notification message will be shown when this happens or will be said in the results dialog.
+This is always done for compatible when the extension setting to show Play Actions is enabled to allow the extension to show it as an option during game startup. A notification message will be shown when this happens or will be said in the results dialog.
 
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_05.jpg)
 
