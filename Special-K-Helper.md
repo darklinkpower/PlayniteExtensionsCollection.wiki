@@ -11,7 +11,7 @@ Sections:
 ***
 
 ## Requirements
-1. If you don't have Special K installer, check the [Install Special K](#install-special-k) section. (Obligatory)
+1. If you don't have Special K installed, check the [Install Special K](#install-special-k) section. (Obligatory)
 
 2. If you want to use [Reshade](https://reshade.me/) with Special K, check the [Install Reshade for Special K](#install-reshade-for-special-k) section. (Optional)
 
