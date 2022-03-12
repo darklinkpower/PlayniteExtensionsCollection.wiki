@@ -1,3 +1,20 @@
+## Requirements
+1. If you don't have Special K installer, check the [Install Special K](#install-special-k) section.
+2.If you want to use [Reshade](https://reshade.me/) with Special K, check the [Install Reshade for Special K](#install-reshade-for-special-k) section.
+
+## Troubleshooting
+
+### File not found notification error
+A critical file is missing from your Playnite install. This can be fixed by doing an install as explained in the [Install Special K](https://github.com/darklinkpower/PlayniteExtensionsCollection/wiki/Special-K-Helper#install-special-k) section.
+
+### Special K not starting
+1. Verify that there isn't a notification error when launching games. A notification can be added if there was an error when starting Special K.
+2. Verify that the extension is not set as disabled mode in the sidebar button if it is enabled
+![](https://i.imgur.com/kMGHTje.png)
+3. Verify if the services are detected as active on SKIF. If it is detected as running, then SK doesn't have the path to enable the game whitelisted in `Settings` -> `Whitelist Patterns` or has a compatibility issue with the game
+
+If there are still issues, please contact me via a new issue or on the Playnite discord.
+
 ## Install Special K
 Download Special K from Discord server: https://discord.gg/specialk
 
@@ -18,7 +35,3 @@ Special K is not compatible with all games and can introduce issues that can ran
 
 You can also temporarily disable starting Special K with games to test if it is the culprit of the issues by setting the extension button on the sidebar to disabled and trying to launch the game again
 ![](https://i.imgur.com/caYlJg9.png)
-
-## File not found notification error
-A critical file is missing from your Playnite install. This can be fixed by doing an install as explained in the "Install Special K" section
-
