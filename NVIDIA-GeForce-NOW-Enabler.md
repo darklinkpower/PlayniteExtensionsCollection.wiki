@@ -3,13 +3,11 @@
 
 ![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_01.jpg)
 
-![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_02.jpg)
-
 2. If you use the extensions submenu, you will be shown a dialog with the results.
 
-![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_03.jpg)
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_02.jpg)
 
-![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_06.jpg)
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/NVIDIAGeForceNowEnabler/wiki_03.jpg)
 
 3. Games that have been succesfully detected as supported, will have a "NVIDIA GeForce NOW" feature added to them and will show the option to launch them via the service when launching them.
 
