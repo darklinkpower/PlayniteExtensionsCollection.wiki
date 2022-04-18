@@ -1,17 +1,3 @@
-## Image Splashscreen is not showing
-It can be caused by powershell not being correctly set in the `PATH` enviroment variable.
-To verify this, run the following in a powershell window:
-```powershell
-(($env:path).split(';')) -contains "C:\Windows\System32\WindowsPowerShell\v1.0\"
-```
-
-If the result is `False`, use the following command to add powershell to the `PATH` enviroment variable and fix the issue. Powershell needs to be running as administrator:
-```powershell
-[System.Environment]::SetEnvironmentVariable("Path", "C:\Windows\System32\WindowsPowerShell\v1.0\;" + [Environment]::GetEnvironmentVariable('Path', [EnvironmentVariableTarget]::Machine), [System.EnvironmentVariableTarget]::Machine)
-```
-
-Afterwards, restart Playnite to make changes take effect.
-
 ## Videos are not playing
 First verify that Windows Media Player is installed in your system. If it's not installed you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
 
