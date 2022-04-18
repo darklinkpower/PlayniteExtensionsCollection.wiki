@@ -1,10 +1,11 @@
 ## Videos are not playing
 First verify that Windows Media Player is not enabled or installed in your system. If it's not installed you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
 
-
-Full integration tutorial for theme developers is available in the Playnite documentation: https://playnite.link/docs/devel/tutorials/themes/extensionIntegration.html
-
 ## Integration of custom controls in custom themes
+
+
+
+Full integration tutorial for theme developers is available in the Playnite documentation: https://playnite.link/docs/master/tutorials/themes/extensionIntegration.html
 
 ### Visibility of elements according to extension installation status
 Example:
