@@ -4,7 +4,7 @@ Full integration tutorial for theme developers is available in the Playnite docu
 
 ### Visibility of elements according to extension installation status
 Example:
-```
+```xml
 [...]
 <Grid Visibility="{PluginStatus Plugin=Review_Viewer_ca24e37a-76d9-49bf-89ab-d3cba4a54bd1, Status=Installed}">
 [...]
@@ -12,7 +12,7 @@ Example:
 It can also be used to return a `bool` value if used in another property.
 
 ### Steam reviews control
-```
+```xml
 <ContentControl x:Name="ReviewViewer_ReviewsControl" />
 ```
 ![](https://i.imgur.com/cC83qSI.png)
@@ -26,6 +26,24 @@ The source name of the plugin is `ReviewViewer`
 |:------------------------:|:----:|:-------:|:---------------------------------------------------------------:|
 | ReviewsAvailable         | bool | false   | Indicates if the Reviews Viewer control is visible and available for the current game. The control will be made visible for Steam games and PC games |
 
+Binding example:
+
+```xml
+[...]
+<StackPanel>
+    <StackPanel.Style>
+        <Style TargetType="StackPanel">
+            <Setter Property="Visibility" Value="Collapsed" />
+            <Style.Triggers>
+                <DataTrigger Binding="{PluginSettings Plugin=ReviewViewer, Path=IsControlVisible, FallbackValue=False}" Value="True">
+                    <Setter Property="Visibility" Value="Visible" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+[...]
+```
+
 ### Localization strings
 
 Localization strings can be used in themes when the extension is installed.
@@ -33,6 +51,6 @@ Localization strings can be used in themes when the extension is installed.
 To check available strings refer to: https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/ReviewViewer/Localization/en_US.xaml
 
 Example:
-```
+```xml
 <Label Content="{DynamicResource LOCReview_Viewer_ReviewsLabel}"/>
 ```
