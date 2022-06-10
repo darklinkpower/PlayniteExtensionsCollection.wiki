@@ -17,6 +17,15 @@ It can also be used to return a `bool` value if used in another property.
 ```
 ![](https://i.imgur.com/cC83qSI.png)
 
+### Extension data specific of the selected game
+
+The source name of the plugin is `ReviewViewer`
+
+
+|         Setting          | Type | Default |                       Description                               |
+|:------------------------:|:----:|:-------:|:---------------------------------------------------------------:|
+| ReviewsAvailable         | bool | false   | Indicates if the Reviews Viewer control is visible and available for the current game. The control will be made visible for Steam games and PC games |
+
 ### Localization strings
 
 Localization strings can be used in themes when the extension is installed.
