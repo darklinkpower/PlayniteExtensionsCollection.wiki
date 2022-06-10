@@ -9,7 +9,7 @@ Full integration tutorial for theme developers is available in the Playnite docu
 
 ### Visibility of elements according to extension installation status
 Example:
-```
+```xml
 [...]
 <Grid Visibility="{PluginStatus Plugin=ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429, Status=Installed}">
 [...]
@@ -17,14 +17,14 @@ Example:
 It can also be used to return a `bool` value if used in another property.
 
 ### Video control
-```
+```xml
 <ContentControl x:Name="ExtraMetadataLoader_VideoLoaderControl" />
 ```
 ![](https://i.imgur.com/TdenKbg.jpeg)
 
 
 ### Logo control
-```
+```xml
 <ContentControl x:Name="ExtraMetadataLoader_LogoLoaderControl" />
 ```
 ![](https://i.imgur.com/WkKNETh.png)
@@ -52,7 +52,7 @@ The source name of the plugin is `ExtraMetadataLoader`
 | LogoVerticalAlignment          | VerticalAlignment   | Center  | Indicates the vertical alignment of the logo configured in settings                   
 
 Binding example:
-```
+```xml
 [...]
 <StackPanel>
     <StackPanel.Style>
@@ -82,7 +82,7 @@ Binding example:
 
 Binding example:
 
-```
+```xml
 [...]
 <StackPanel>
     <StackPanel.Style>
