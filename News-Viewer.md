@@ -4,7 +4,7 @@ Full integration tutorial for theme developers is available in the Playnite docu
 
 ### Visibility of elements according to extension installation status
 Example:
-```
+```xml
 [...]
 <Grid Visibility="{PluginStatus Plugin=NewsViewer_15e03ffe-90f6-4e8e-bd4d-94514777481d, Status=Installed}">
 [...]
@@ -12,7 +12,7 @@ Example:
 It can also be used to return a `bool` value if used in another property.
 
 ### News Viewer control
-```
+```xml
 <ContentControl x:Name="NewsViewer_NewsViewerControl" />
 ```
 ![](https://i.imgur.com/1wcdboN.png)
@@ -24,13 +24,13 @@ The source name of the plugin is `NewsViewer`
 
 |         Setting          | Type | Default |                       Description                               |
 |:------------------------:|:----:|:-------:|:---------------------------------------------------------------:|
-| ReviewsAvailable         | bool | false   | Indicates if the selected game has news available               |
+| IsControlVisible         | bool | false   | Indicates if the News Viewer control is visible             |
 
 
 
 Binding example:
 
-```
+```xml
 [...]
 <StackPanel>
     <StackPanel.Style>
