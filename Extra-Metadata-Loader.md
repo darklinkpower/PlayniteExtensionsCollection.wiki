@@ -22,6 +22,15 @@ It can also be used to return a `bool` value if used in another property.
 ```
 ![](https://i.imgur.com/TdenKbg.jpeg)
 
+### Video control Custom
+This control is the same as the video control but can force to configure if the control can display controls or play sound
+```xml
+<ContentControl x:Name="ExtraMetadataLoader_VideoLoaderControl_Controls_Sound" />
+<ContentControl x:Name="ExtraMetadataLoader_VideoLoaderControl_Controls_NoSound" />
+<ContentControl x:Name="ExtraMetadataLoader_VideoLoaderControl_NoControls_NoSound" />
+<ContentControl x:Name="ExtraMetadataLoader_VideoLoaderControl_NoControls_Sound" />
+```
+
 
 ### Logo control
 ```xml
