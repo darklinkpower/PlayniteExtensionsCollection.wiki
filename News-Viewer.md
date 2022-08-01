@@ -112,9 +112,9 @@ https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source
 The source name of the plugin is `NewsViewer`
 
 
-|         Setting          | Type | Default |                       Description                                                           |
-|:------------------------:|:----:|:-------:|:-------------------------------------------------------------------------------------------:|
-| PlayersCountAvailable    | bool | false   | Indicates current players for the current game has been obtained and the control is visible |
+|         Setting          | Type | Default |                       Description                                                                      |
+|:------------------------:|:----:|:-------:|:------------------------------------------------------------------------------------------------------:|
+| PlayersCountAvailable    | bool | false   | Indicates if data of current players for the current game has been obtained and the control is visible |
 
 
 
