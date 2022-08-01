@@ -92,7 +92,7 @@ Afterwards, the created button style can be added to the `ContentControl` resour
 <ContentControl x:Name="NewsViewer_PlayersInGameViewerControl">
     <ContentControl.Resources>
         <Style TargetType="Button" BasedOn="{StaticResource PlayersCountButtonStyle}">
-            <Setter Property="Foreground" Value="Blue"/>
+            <Setter Property="Foreground" Value="Green"/>
         </Style>
     </ContentControl.Resources>
 </ContentControl>
