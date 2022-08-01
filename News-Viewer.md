@@ -75,10 +75,10 @@ This control by default only contains a button with the number of players in-gam
                     <StackPanel Orientation="Horizontal">
                         <ContentPresenter VerticalAlignment="{TemplateBinding VerticalAlignment}" />
                         <TextBlock Foreground="{TemplateBinding Foreground}"
-                                    FontSize="{TemplateBinding FontSize}"
-                                    VerticalAlignment="{TemplateBinding VerticalAlignment}"
-                                    Tag="{DynamicResource LOC_NewsViewer_PlayersInGameViewerControl_InGameCountLabel}"
-                                    Text="{Binding Path=Tag, RelativeSource={RelativeSource Self}, StringFormat=' {0}'}"/>
+                                   FontSize="{TemplateBinding FontSize}"
+                                   VerticalAlignment="{TemplateBinding VerticalAlignment}"
+                                   Tag="{DynamicResource LOC_NewsViewer_PlayersInGameViewerControl_InGameCountLabel}"
+                                   Text="{Binding Path=Tag, RelativeSource={RelativeSource Self}, StringFormat=' {0}'}"/>
                     </StackPanel>
                 </Border>
             </ControlTemplate>
