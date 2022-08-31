@@ -4,7 +4,8 @@ To start downloading videos you'll need to configure a few things first
 
 ![](https://i.imgur.com/N9uR7pV.png)
 
-1. First download the required files by clicking the buttons in the screenshot. The numbers indicate which button you have to click to download the file that contains the required file.
+1. Go to the extension settings page. It is located in MainMenu -> Add-ons... -> Extensions settings -> Generic -> Extra Metadata Loader
+2. Download the required files by clicking the buttons in the screenshot. The numbers indicate which button you have to click to download the file that contains the required file.
 2. Extract the files in any location
 3. Click the "Browse..." buttons of each of the required files and select the file it asks you
 
