@@ -22,7 +22,9 @@ To start downloading videos you'll need to configure a few things first
 
 ## Streaming videos
 
-The extension supports streaming videos on demand directly from Steam without needing to download them. For this, this option needs to be enabled (Option is enabled by default). Be aware that some Fullscreen Mode themes don't use the Extra Metadata Loader extension to play videos so this feature will not be available for those themes.
+The extension supports streaming videos on demand directly from Steam without needing to download them. For this, this option needs to be enabled (Option is enabled by default).
+
+🚧**Be aware that some Fullscreen Mode themes don't use the Extra Metadata Loader extension to play videos so this feature will not be available for those themes.**
 
 ![](https://i.imgur.com/Htnr2Cu.png)
 
