@@ -1,3 +1,11 @@
+## Pre-made videos download
+
+* Platforms and Sources by joyrider3774: https://mega.nz/folder/pwZgkRJJ#OjxmD7BWsUmzJrX-fN_vsg
+* Specific games by Lupusur: https://mega.nz/folder/IhJzlA5J#jPE2LLa9TtUTI__kG2aE3g
+* Wii games by TheyCallMeBruski: https://mega.nz/folder/MDpTBAgQ#SVNMXNb10Pe4jdW_etgEPQ
+* Intro videos by Beelzabi: https://mega.nz/folder/Uh5QCAoK#Pj4LPMD8ncdQzocVPNxOvA
+* GOG videos by Hex: https://drive.google.com/drive/folders/1AZuPl9l-k-CcswYLdBxHuqx7fibAd8X4?usp=sharing
+
 ## Videos are not playing
 First verify that Windows Media Player is installed in your system. If it's not installed you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
 
