@@ -1,3 +1,11 @@
+### Description
+
+Display Steam reviews in compatible themes
+
+### Game is not obtaining reviews
+
+Only Steam games or games with a Steam store link are supported by the extension.
+
 Full integration tutorial for theme developers is available in the Playnite documentation: https://playnite.link/docs/devel/tutorials/themes/extensionIntegration.html
 
 ## Integration of custom controls in custom themes
