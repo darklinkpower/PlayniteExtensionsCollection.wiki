@@ -11,7 +11,7 @@ Features:
 - Play Action opens the entry AniList URL.
 - Adds links to stream or read imported entries, provided by [MAL-Sync](https://malsync.moe/)'s API.
 
-Notes:
+### Notes:
 - It's suggested to use an exclusive Playnite installation for this extension to not saturate the database with entries, genres and specially tags.
 - The extension can't update in any way information back to AniList. It was made in mind for just viewing in Playnite, while all the entries updating would be automatically made by [MAL-Sync](https://malsync.moe/) in your browser.
 
