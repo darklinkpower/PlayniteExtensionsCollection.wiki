@@ -1,3 +1,34 @@
+### Description
+
+Improve functionality when using Special K with Playnite
+
+Functionality:
+
+1. Automatically start or stop Special K global injection services when starting and closing games.
+2. Configure in extension settings the settings of new profiles created by Special K when a game starts. Be aware that this will not apply if the game has already a profile created prior to using the extension, in which case you can delete the profiles so it can be generated the next time the game starts.
+3. Automatically configure a profile specific for the launched game if Reshade has been configured to work with Reshade. Be aware that from my testing, Reshade may not work for some games, especially 32 bits games.
+4. Allow to use the Steam overlay in non Steam games if Steam is running. For this to be possible, the "Enable Steam overlay" option for new profiles must be enabled.
+5. Allow to open the Steam Controller configuration window for games from the right click menu. This includes non-Steam games that have been enabled to use the Steam overlay.
+6. A editor for Special K profiles.
+
+The extension works in two modes:
+1. Global mode: Services will be started for all games except those excluded by the user using the extension functions.
+2. Selective mode: Services will only be started for games enabled by the user.
+
+The extension also implements a button in the sidebar to completely disallow starting the service no matter the settings or configuration.
+
+![](https://i.imgur.com/AOd5RV6.png)
+
+**Disclaimer: Special K may be detected by anticheat software as malicious and may get you banned. For this reason you should not use Special K with those games, which you can do by excluding the games using the functionality provided by the extension. I won't be responsible if any issue happens if anyone was not careful with this.**
+
+### Screenshots
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/SpecialKHelper/screenshot_01.jpg)
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/SpecialKHelper/screenshot_02.jpg)
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/SpecialKHelper/screenshot_03.jpg)
+
 Sections:
 
 * [Requirements](#requirements)
