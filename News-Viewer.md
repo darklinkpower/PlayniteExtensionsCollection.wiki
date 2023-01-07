@@ -1,3 +1,11 @@
+### Description
+
+Adds support to display news for Steam games in compatible themes and adds a sidebar button to open the Steam news page in Playnite
+
+### Screenshots
+
+![](https://i.imgur.com/qehnqVM.png)
+
 Full integration tutorial for theme developers is available in the Playnite documentation: https://playnite.link/docs/devel/tutorials/themes/extensionIntegration.html
 
 ## Integration of custom controls in custom themes
