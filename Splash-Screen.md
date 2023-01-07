@@ -1,3 +1,34 @@
+### Description
+
+This extension can show an intro video and an image when starting a game.
+
+Videos can be configured:
+
+    For specific game
+    For specific game source
+    For specific platform
+    For specific Playnite mode (Desktop/Fullscreen)
+
+If videos are enabled, the extension will look in the mentioned order to show a video and play it if available.
+
+For the splash image, the extension will try to use the image in the following order:
+
+    Game background image
+    From configured background image of the game platform
+    Use a generic Playnite image [made by aeronius](https://playnite.link/forum/thread-527.html)
+
+
+Splash images can be configured to show the logo on top if it has been added by the Extra Metadata Tools extension.
+
+Extension behavior can be configured independently for Playnite Desktop and Fullscreen modes.
+
+### Notes (Please read):
+
+* Video support requires that Window Media Player is installed in your system.
+* Videos need to be mp4 format. For supported videos, I can only confirm that videos with h264 codec, yuv420 color space and mp3 audio are supported so if your video isn't playing you should encode it with those specifications.
+* Videos will lock Playnite until they finish playing so be sure to only use short videos, as intended.
+* Please be aware that certain launchers like Amazon games will steal focus when launching games from it and will show over the splash image and nothing can be done as an attempt to fix it. Please understand that there will always be edge cases that the extension has no control over.
+
 ## Pre-made videos download
 
 * Platforms and Sources by joyrider3774: https://mega.nz/folder/pwZgkRJJ#OjxmD7BWsUmzJrX-fN_vsg
