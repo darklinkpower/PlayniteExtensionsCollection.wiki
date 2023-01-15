@@ -1,5 +1,9 @@
 ## Setup
 
+**Please be aware that for the videos to display you need to use a Custom Theme that has added support for the extension.**
+
+**You also need to install the [Extra Metadata Fullscreen Mode Helper](https://playnite.link/addons.html#Extra_Metadata_tools_2e0349ed-6da2-4095-9457-4c9fb544551e) extension if you want to use the extension on  Fullscreen Mode**
+
 To start downloading videos you'll need to configure a few things first
 
 ![](https://i.imgur.com/N9uR7pV.png)
@@ -11,8 +15,7 @@ To start downloading videos you'll need to configure a few things first
 
 4*. The YouTube cookies file is not needed but it's highly recommended to configure it because it allows you to download videos that have an age restriction on YouTube. Tutorial of how to obtain the file is described here: https://github.com/ytdl-org/youtube-dl/blob/master/README.md#how-do-i-pass-cookies-to-youtube-dl
 
-Please be aware that for the videos to display you need to use a Custom Theme that has added support for the extension. You also need to install the "Extra Metadata Fullscreen Mode Helper" extension if you want to use the extension on  Fullscreen Mode
-## How to download videos
+**## How to download videos**
 
 1. First make sure that you have followed the steps in the [Setup section](#Setup)
 2. On Playnite desktop mode, select the games you want to download videos for via standard ways (Single right click, Ctrl+Click, Ctrl+A, Shift+Click), right click and select the following menu item.
