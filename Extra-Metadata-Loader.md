@@ -32,5 +32,7 @@ The extension supports streaming videos on demand directly from Steam without ne
 
 ![](https://i.imgur.com/Htnr2Cu.png)
 
+# Troubleshooting
+
 ## Videos are not playing
 First verify that Windows Media Player is enabled and installed in your system. If it's not installed you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
