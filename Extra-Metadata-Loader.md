@@ -35,4 +35,25 @@ The extension supports streaming videos on demand directly from Steam without ne
 # Troubleshooting
 
 ## Videos are not playing
-First verify that Windows Media Player is enabled and installed in your system. If it's not installed you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
+
+For troubleshooting purposes, please first uninstall a theme that myself (darklinkpower) develop, like [Harmony, Helium, Mythic or Stardust](https://github.com/darklinkpower/PlayniteExtensionsCollection#themes). This is because there are themes that don't use the extension video player and could be the cause of the issue
+
+If you are seeing only the video player buttons like in the following screenshots, then there is an issue in your PC with the Windows Media Player.
+
+![](https://i.imgur.com/akMkLuG.png)
+
+### Verifying that `Windows Media Player` is installed and enabled
+
+1. Hit the Windows Key on your keyboard and type: `appwiz.cpl`. Then click the app result from the top.
+
+![](https://i.imgur.com/o9AG6X4.png)
+
+2. Next, click the “Turn Windows features on or off” link on the left side
+
+![](https://i.imgur.com/hKGFxgz.png)
+
+3. In the following window, scroll down and verify that "Media Features" and "Windows Media Player" boxes **are checked**. If they aren't, check them, click "OK" to save and restart your PC.
+
+![](https://i.imgur.com/sq2arpd.png)
+
+4. If the issue was not that Windows Media Player was disabled or the boxes are missing, it could be that it's uninstalled from your PC, in which case you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
