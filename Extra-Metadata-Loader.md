@@ -36,7 +36,7 @@ The extension supports streaming videos on demand directly from Steam without ne
 
 ## Videos are not playing
 
-For troubleshooting purposes, please first uninstall a theme that myself (darklinkpower) develop, like [Harmony, Helium, Mythic or Stardust](https://github.com/darklinkpower/PlayniteExtensionsCollection#themes). This is because there are themes that don't use the extension video player and could be the cause of the issue
+For troubleshooting purposes, please first install and enable a theme that myself (darklinkpower) develop, like [Harmony, Helium, Mythic or Stardust](https://github.com/darklinkpower/PlayniteExtensionsCollection#themes). This is because there are themes that don't use the extension video player and could be the cause of the issue
 
 If you are seeing only the video player buttons like in the following screenshots, then there is an issue in your PC with the Windows Media Player.
 
