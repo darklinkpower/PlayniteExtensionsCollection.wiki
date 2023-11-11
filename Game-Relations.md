@@ -25,3 +25,7 @@ The source name of the plugin is `GameRelations`
 Settings support to access `GameRelationsSettings` object: https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/GameRelations/GameRelationsSettings.cs
 
 Properties of objects in settings defined here: https://github.com/darklinkpower/PlayniteExtensionsCollection/tree/master/source/Generic/GameRelations/Models
+
+### Localization strings
+
+Available here: https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/GameRelations/Localization/en_US.xaml
