@@ -1,5 +1,7 @@
 # Integration of custom controls in custom themes
 
+Localization strings: https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/WebExplorer/Localization/en_US.xaml
+
 ## Web View Control
 
 Plugin source name: WebExplorer
@@ -17,14 +19,14 @@ These properties are intended to be used by themes to implement support for the 
 |         Property | Type | Default |                       Description                               |
 |:------------------------:|:----:|:-------:|:---------------------------------------------------------------:|
 | IsControlVisible         | bool | false   | Indicates if the control is visible |
-| BrowserCommands         | ThemesWebHostControlCommandsForwarder | -   | Object with public commands to control browser navigation |
-| BrowserInformation         | ThemesWebHostControlInformationForwarder | -   | Object with browser information |
-| BookmarksWithCommand         | List`<BookmarksWithCommand`> | -   | Bookmarks that include a command to browse to its address |
+| BrowserCommands         | [ThemesWebHostControlCommandsForwarder](https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/WebExplorer/WebViewPlayniteControl/Models/ThemesWebHostControlCommandsForwarder.cs) | -   | Object with public commands to control browser navigation |
+| BrowserInformation         | [ThemesWebHostControlInformationForwarder](https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/WebExplorer/WebViewPlayniteControl/Models/ThemesWebHostControlInformationForwarder.cs) | -   | Object with browser information |
+| BookmarksWithCommand         | List<[BookmarksWithCommand](https://github.com/darklinkpower/PlayniteExtensionsCollection/blob/master/source/Generic/WebExplorer/WebViewPlayniteControl/Models/BookmarksWithCommand.cs)> | -   | Bookmarks that include a command to browse to its address |
 
 ### Theme Integration examples:
 Notes:
 - If the browser is blurry, set `SnapsToDevicePixels="True" UseLayoutRounding="True"` to its parent panel.
-- A `Heigth` must be set to the controls
+- A `Height` must be set to the controls
 
 #### BrowserHostViewControl
 
