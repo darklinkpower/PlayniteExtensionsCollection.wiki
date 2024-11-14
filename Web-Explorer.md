@@ -30,6 +30,8 @@ Notes:
 
 #### BrowserHostViewControl
 
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/WebExplorer/screenshot_02.webp)
+
 ```xml
 <StackPanel Name="WebExplorerPanel"
             Visibility="{Binding ElementName=WebExplorer_BrowserHostViewControl, Path=Content.IsControlVisible, Converter={StaticResource BooleanToVisibilityConverter}, TargetNullValue=Collapsed, FallbackValue=Collapsed}">
@@ -41,6 +43,8 @@ Notes:
 ```
 
 #### BrowserHostOnlyBrowserVisibleControl
+
+![](https://raw.githubusercontent.com/darklinkpower/PlayniteExtensionsCollection/master/screenshots/WebExplorer/screenshot_04.webp)
 
 ```xml
 <StackPanel Visibility="{Binding ElementName=WebExplorer_BrowserHostOnlyBrowserVisibleControl, Path=Content.IsControlVisible, Converter={StaticResource BooleanToVisibilityConverter}, TargetNullValue=Collapsed, FallbackValue=Collapsed}"
