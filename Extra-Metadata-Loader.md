@@ -57,3 +57,9 @@ If you are seeing only the video player buttons like in the following screenshot
 ![](https://i.imgur.com/sq2arpd.png)
 
 4. If the issue was not that Windows Media Player was disabled or the boxes are missing, it could be that it's uninstalled from your PC, in which case you can install it from [here.](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287)
+
+### Incompatibility with K-Lite Codec Pack
+
+An [user has reported](https://www.reddit.com/r/playnite/comments/1kz45q7/help_needed_extra_metadata_loader_not_loading/mvdi9or/) that they were able to fix the issue by disabling Media Foundation for mp4 files using Codec Tweak Tool that comes with [K-Lite Codec Pack](https://codecguide.com/download_kl.htm). Only 32 bits settings should affect video Playback in the extension but if it doesn't work, try also with 64 bits.
+
+![](https://i.imgur.com/CuztTj6.png)
